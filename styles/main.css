@@ -1,0 +1,176 @@
+/* =========================================
+   Paleta de Colores Rosas y Estilos Globales
+   ========================================= */
+:root {
+  --rosa-pastel: #fff0f5;   /* Fondo general (LavenderBlush) */
+  --rosa-claro: #ffb6c1;    /* Bordes y fondo de tarjetas (LightPink) */
+  --rosa-fucsia: #ff69b4;   /* Botones y acentos principales (HotPink) */
+  --rosa-oscuro: #c71585;   /* Texto de títulos y hover (MediumVioletRed) */
+  --blanco: #ffffff;
+  --texto-gris: #555555;
+  --sombra: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--rosa-pastel);
+  color: var(--texto-gris);
+  line-height: 1.6;
+  padding: 20px;
+}
+
+#app {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   Estilos del Header y Navegación
+   ========================================= */
+header {
+  background-color: var(--blanco);
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: var(--sombra);
+  margin-bottom: 30px;
+  border-bottom: 3px solid var(--rosa-fucsia);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--rosa-oscuro);
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  color: var(--blanco);
+  background-color: var(--rosa-fucsia);
+}
+
+/* =========================================
+   Títulos y Textos
+   ========================================= */
+h1 {
+  color: var(--rosa-oscuro);
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h3 {
+  color: var(--rosa-fucsia);
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+strong {
+  color: var(--rosa-oscuro);
+}
+
+/* =========================================
+   Contenedor y Tarjetas (ItemCard)
+   ========================================= */
+.items-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--blanco);
+  border: 2px solid var(--rosa-claro);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: var(--sombra);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(255, 105, 180, 0.2);
+  border-color: var(--rosa-fucsia);
+}
+
+/* =========================================
+   Botones y Enlaces
+   ========================================= */
+.btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 12px 20px;
+  background-color: var(--rosa-fucsia);
+  color: var(--blanco);
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--rosa-oscuro);
+  transform: scale(1.03);
+}
+
+/* =========================================
+   Vista de Detalle (ItemDetailView)
+   ========================================= */
+.item-detail {
+  background-color: var(--blanco);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: var(--sombra);
+  border: 2px solid var(--rosa-fucsia);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.item-detail h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.item-detail p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.item-detail .btn {
+  width: auto;
+  display: inline-block;
+  background-color: var(--texto-gris);
+  margin-top: 30px;
+}
+
+.item-detail .btn:hover {
+  background-color: #333;
+}
